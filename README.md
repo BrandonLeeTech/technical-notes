@@ -1,12 +1,12 @@
-# 自動化測試筆記：Appium、API 測試、Docker 與 CI/CD
+# Automation Testing Notes: Appium, API Testing, Docker, and CI/CD
 
-這個 repository 收錄 Appium 自動化測試、API 測試、測試報告、Android ADB 疑難排解、Python 與 Docker 環境，以及 CI/CD 維護筆記。
+This repository collects notes on Appium automation, API testing, test reporting, Android ADB troubleshooting, Python and Docker environments, and CI/CD maintenance.
 
-## 瀏覽筆記
+## Browse the Notes
 
-前往 [自動化測試筆記網站](https://brandonleetech.github.io/technical-notes/) 閱讀已發布的內容。
+Visit the [Automation Testing Notes site](https://brandonleetech.github.io/technical-notes/) to read the published articles.
 
-## 本機預覽
+## Preview Locally
 
 ```bash
 python -m venv .venv
@@ -15,19 +15,19 @@ pip install -r requirements.txt
 mkdocs serve
 ```
 
-啟動後，在瀏覽器開啟 `http://127.0.0.1:8000`。若要在本機建置網站，請執行：
+After the server starts, open `http://127.0.0.1:8000` in your browser. To build the site locally, run:
 
 ```bash
 mkdocs build --strict
 ```
 
-## 部署
+## Deployment
 
-建立 Pull Request 或推送至 `main` 時，GitHub Actions 會執行建置檢查。若要發布網站，請在 **Settings → Pages → Build and deployment → Source** 選擇 **GitHub Actions**，並在 **Settings → Secrets and variables → Actions → Variables** 新增 Repository Variable：`PUBLISH_PAGES=true`。未設定此變數時，工作流程只會建置，不會發布網站。
+GitHub Actions runs a build check when you open a pull request or push to `main`. To publish the site, go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**. Then go to **Settings → Secrets and variables → Actions → Variables** and add the repository variable `PUBLISH_PAGES=true`. Without this variable, the workflow builds the site but does not publish it.
 
-## 專案結構
+## Project Structure
 
-- `docs/`：Markdown 筆記與圖片
-- `mkdocs.yml`：MkDocs 主題與導覽設定
-- `.github/workflows/pages.yml`：GitHub Actions 建置與部署工作流程
-- `requirements.txt`：MkDocs 建置依賴
+- `docs/`: Markdown notes and images
+- `mkdocs.yml`: MkDocs theme and navigation configuration
+- `.github/workflows/pages.yml`: GitHub Actions workflow for building and deploying the site
+- `requirements.txt`: MkDocs build dependencies
